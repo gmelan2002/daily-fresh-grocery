@@ -1,0 +1,12 @@
+/* ===== Responsive extras ===== */
+@media (max-width: 480px) {
+  .btn { padding: 9px 16px; font-size: 0.9rem; }
+  .header-inner { gap: 10px; }
+  .logo { font-size: 1.05rem; }
+  .logo .mark { width: 30px; height: 30px; }
+  .search-bar { max-width: 140px; }
+  .hero h1 { font-size: 1.6rem; }
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+  .pd-layout { gap: 20px; }
+  .cart-layout, .checkout-layout { gap: 16px; }
+}

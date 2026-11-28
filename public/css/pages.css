@@ -1,0 +1,28 @@
+/* ===== Page-specific (neomorphic) ===== */
+.shop-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.shop-toolbar .left { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.shop-toolbar select { min-width: 160px; }
+
+.breadcrumb {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  margin-bottom: 20px;
+}
+.breadcrumb a { color: var(--text-muted); }
+.breadcrumb a:hover { color: var(--accent); text-decoration: none; }
+
+.hero-stats {
+  display: flex;
+  gap: 28px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+.hero-stat .num { font-size: 1.6rem; font-weight: 800; color: var(--accent); }
+.hero-stat .lbl { font-size: 0.8rem; color: var(--text-dim); }

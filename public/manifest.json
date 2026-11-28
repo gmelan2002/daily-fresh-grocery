@@ -1,0 +1,12 @@
+{
+  "name": "Daily Fresh Grocery",
+  "short_name": "DailyFresh",
+  "description": "Fresh groceries delivered daily",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#d4af37",
+  "icons": [
+    { "src": "/images/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

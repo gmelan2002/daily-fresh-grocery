@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product - Daily Fresh Grocery</title>
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="manifest" href="/manifest.json" />`n</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo"><span class="mark">D</span> Daily Fresh</a>
+      <nav class="nav">
+        <a href="/" data-i18n="home">Home</a>
+        <a href="/shop.html" data-i18n="shop">Shop</a>
+        <a href="/about.html" data-i18n="about">About</a>
+        <a href="/account.html" data-i18n="account">Account</a>
+      </nav>
+      <div class="search-bar">
+        <span class="icon">🔍</span>
+        <input type="text" id="globalSearch" placeholder="Search groceries..." />
+      </div>
+      <div class="header-actions"><span id="authSlot"></span>
+        <button class="theme-toggle" id="langToggle" aria-label="Toggle language" style="font-size:0.8rem;font-weight:700">EN</button>`n        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <a href="/wishlist.html" class="icon-btn" aria-label="Wishlist">?? <span class="cart-count" id="wishCount">0</span></a>`n        <a href="/cart.html" class="icon-btn" aria-label="Cart">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="breadcrumb" id="breadcrumb"></div>
+        <div id="productDetail"><div class="loader"><div class="spinner"></div></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col"><a href="/" class="logo" style="margin-bottom:12px"><span class="mark">D</span> Daily Fresh</a><p style="color:var(--text-muted);font-size:0.9rem">Fresh groceries delivered daily.</p></div>
+        <div class="footer-col"><h4>Shop</h4><a href="/shop.html">All Products</a></div>
+        <div class="footer-col"><h4>Account</h4><a href="/account.html">My Account</a><a href="/cart.html">Cart</a></div>
+        <div class="footer-col"><h4>Company</h4><a href="/about.html">About Us</a></div>
+      </div>
+      <div class="footer-bottom">© 2026 Daily Fresh Grocery.</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/js/theme.js"></script>
+  <script src="/js/api.js"></script>`n  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>`n  <script src="/js/auth.js"></script>`n  <script src="/js/i18n.js"></script>
+  <script src="/js/cart.js"></script>
+  <script src="/js/products.js"></script>
+  <script src="/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      loadProductDetail();
+      const gs = document.getElementById('globalSearch');
+      gs.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && gs.value.trim()) location.href = '/shop.html?q=' + encodeURIComponent(gs.value.trim());
+      });
+    });
+  </script>
+</body>
+</html>

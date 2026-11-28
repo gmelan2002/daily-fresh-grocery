@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Daily Fresh Grocery</title>
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="manifest" href="/manifest.json" />`n</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo"><span class="mark">D</span> Daily Fresh Admin</a>
+      <nav class="nav">
+        <a href="/admin.html" class="active">Dashboard</a>
+      </nav>
+      <div class="header-actions">
+        <span id="authSlot"></span>
+        <button class="theme-toggle" id="langToggle" aria-label="Toggle language" style="font-size:0.8rem;font-weight:700">EN</button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2 style="margin-bottom:20px">Admin Dashboard</h2>
+        <div id="adminGate"><div class="loader"><div class="spinner"></div></div></div>
+        <div id="adminContent" style="display:none">
+          <div class="features" style="margin-bottom:24px" id="statsBox"></div>
+          <div style="display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap">
+            <button class="btn btn-gold btn-sm tab-btn" data-tab="products">Products</button>
+            <button class="btn btn-outline btn-sm tab-btn" data-tab="orders">Orders</button>
+            <button class="btn btn-outline btn-sm tab-btn" data-tab="users">Users</button>
+            <button class="btn btn-outline btn-sm tab-btn" data-tab="addProduct">+ Add Product</button>
+          </div>
+          <div id="tab-products" class="admin-tab"></div>
+          <div id="tab-orders" class="admin-tab" style="display:none"></div>
+          <div id="tab-users" class="admin-tab" style="display:none"></div>
+          <div id="tab-addProduct" class="admin-tab" style="display:none">
+            <div class="form-card" style="max-width:600px">
+              <h3>Add Product</h3>
+              <div class="form-grid">
+                <div class="form-group"><label>Name</label><input id="apName" style="width:100%" /></div>
+                <div class="form-group"><label>Category</label><select id="apCat" style="width:100%"></select></div>
+                <div class="form-group"><label>Price (₹)</label><input type="number" id="apPrice" style="width:100%" /></div>
+                <div class="form-group"><label>Unit</label><input id="apUnit" style="width:100%" placeholder="1 kg" /></div>
+                <div class="form-group"><label>Stock</label><input type="number" id="apStock" value="50" style="width:100%" /></div>
+                <div class="form-group"><label>Rating</label><input type="number" step="0.1" id="apRating" value="4.5" style="width:100%" /></div>
+                <div class="form-group full"><label>Image URL</label><input id="apImage" style="width:100%" placeholder="/images/products/x.jpg" /></div>
+                <div class="form-group full"><label>Description</label><textarea id="apDesc" rows="2" style="width:100%"></textarea></div>
+              </div>
+              <button class="btn btn-gold mt-2" id="apSubmit">Add Product</button>
+              <div id="apMsg" style="margin-top:8px;color:var(--text-muted)"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><div class="footer-bottom">© 2026 Daily Fresh Grocery.</div></div></footer>
+  <div class="toast" id="toast"></div>
+  <script src="/js/theme.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/i18n.js"></script>
+  <script src="/js/cart.js"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

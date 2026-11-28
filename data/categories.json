@@ -1,0 +1,12 @@
+[
+  { "id": "vegetables", "name": "Vegetables", "icon": "🥬", "image": "/images/categories/vegetables.jpg" },
+  { "id": "fruits", "name": "Fruits", "icon": "🍎", "image": "/images/categories/fruits.jpg" },
+  { "id": "dairy", "name": "Dairy & Eggs", "icon": "🥛", "image": "/images/categories/dairy.jpg" },
+  { "id": "bakery", "name": "Bakery", "icon": "🍞", "image": "/images/categories/bakery.jpg" },
+  { "id": "beverages", "name": "Beverages", "icon": "🧃", "image": "/images/categories/beverages.jpg" },
+  { "id": "snacks", "name": "Snacks", "icon": "🍿", "image": "/images/categories/snacks.jpg" },
+  { "id": "grains", "name": "Grains & Pulses", "icon": "🌾", "image": "/images/categories/grains.jpg" },
+  { "id": "meat", "name": "Meat & Seafood", "icon": "🥩", "image": "/images/categories/meat.jpg" },
+  { "id": "spices", "name": "Spices & Condiments", "icon": "🌶️", "image": "/images/categories/spices.jpg" },
+  { "id": "household", "name": "Household", "icon": "🧹", "image": "/images/categories/household.jpg" }
+]

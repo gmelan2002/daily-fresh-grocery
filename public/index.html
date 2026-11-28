@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Fresh Grocery - Fresh produce delivered daily</title>
+  <meta name="description" content="Daily fresh groceries delivered to your door. Vegetables, fruits, dairy, bakery and more." />
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>" />
+  <link rel="manifest" href="/manifest.json" />`n</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo"><span class="mark">D</span> Daily Fresh</a>
+      <nav class="nav">
+        <a href="/" class="active" data-i18n="home">Home</a>
+        <a href="/shop.html" data-i18n="shop">Shop</a>
+        <a href="/about.html" data-i18n="about">About</a>
+        <a href="/account.html" data-i18n="account">Account</a>
+      </nav>
+      <div class="search-bar">
+        <span class="icon">🔍</span>
+        <input type="text" id="globalSearch" placeholder="Search groceries..." />
+      </div>
+      <div class="header-actions"><span id="authSlot"></span>
+        <button class="theme-toggle" id="langToggle" aria-label="Toggle language" style="font-size:0.8rem;font-weight:700">EN</button>`n        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <a href="/wishlist.html" class="icon-btn" aria-label="Wishlist">?? <span class="cart-count" id="wishCount">0</span></a>`n        <a href="/cart.html" class="icon-btn" aria-label="Cart">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+      <button class="icon-btn menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge badge-gold">Fresh every day</span>
+          <h1>Farm-fresh groceries, <span style="color:var(--accent)">delivered daily</span></h1>
+          <p>Hand-picked vegetables, ripe fruits, dairy, bakery and pantry essentials — straight from local farms to your kitchen. Order before 8 PM for next-morning delivery.</p>
+          <div class="hero-actions">
+            <a href="/shop.html" class="btn btn-gold btn-lg">Shop Now</a>
+            <a href="/shop.html?cat=vegetables" class="btn btn-outline btn-lg">Browse Vegetables</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><div class="num">500+</div><div class="lbl">Products</div></div>
+            <div class="hero-stat"><div class="num">2hr</div><div class="lbl">Delivery</div></div>
+            <div class="hero-stat"><div class="num">100%</div><div class="lbl">Fresh Guarantee</div></div>
+          </div>
+        </div>
+        <div class="hero-visual" style="display:grid;place-items:center;background:var(--bg);box-shadow:var(--shadow-raised-lg)">
+          <div style="text-align:center;padding:20px">
+            <div style="font-size:4rem;margin-bottom:8px">🛒</div>
+            <div style="font-weight:800;font-size:1.4rem;color:var(--accent)">Daily Fresh</div>
+            <div style="color:var(--text-muted);font-size:0.9rem;margin-top:4px">Fresh groceries, delivered daily</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by Category</h2>
+          <a href="/shop.html" class="btn btn-outline btn-sm">View all →</a>
+        </div>
+        <div class="cat-strip" id="catStrip">
+          <div class="skeleton" style="height:90px"></div>
+          <div class="skeleton" style="height:90px"></div>
+          <div class="skeleton" style="height:90px"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured products -->
+    <section class="section" style="background:var(--bg-soft)">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Products</h2>
+          <a href="/shop.html?sort=rating" class="btn btn-outline btn-sm">Top rated →</a>
+        </div>
+        <div class="product-grid" id="featuredGrid">
+          <div class="skeleton" style="height:320px"></div>
+          <div class="skeleton" style="height:320px"></div>
+          <div class="skeleton" style="height:320px"></div>
+          <div class="skeleton" style="height:320px"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo -->
+    <section class="section">
+      <div class="container">
+        <div class="promo">
+          <div>
+            <h2>Free delivery on orders above ₹500</h2>
+            <p>Stock up on fresh produce and pantry staples. No delivery fee, no minimum hassle.</p>
+          </div>
+          <a href="/shop.html" class="btn btn-gold btn-lg">Start Shopping</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section">
+      <div class="container">
+        <div class="features">
+          <div class="feature"><div class="icon">🚚</div><h4>Same-day Delivery</h4><p>Order by 8 PM, get it next morning.</p></div>
+          <div class="feature"><div class="icon">🌿</div><h4>100% Fresh</h4><p>Sourced daily from local farms.</p></div>
+          <div class="feature"><div class="icon">💰</div><h4>Best Prices</h4><p>Fair prices, no hidden charges.</p></div>
+          <div class="feature"><div class="icon">🔒</div><h4>Secure Checkout</h4><p>Safe and simple payment.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="/" class="logo" style="margin-bottom:12px"><span class="mark">D</span> Daily Fresh</a>
+          <p style="color:var(--text-muted);font-size:0.9rem">Your neighborhood fresh grocery store, now online. Quality you can trust, delivered to your door.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="/shop.html">All Products</a>
+          <a href="/shop.html?cat=vegetables">Vegetables</a>
+          <a href="/shop.html?cat=fruits">Fruits</a>
+          <a href="/shop.html?cat=dairy">Dairy</a>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <a href="/account.html">My Account</a>
+          <a href="/cart.html">Cart</a>
+          <a href="/checkout.html">Checkout</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="/about.html">About Us</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Daily Fresh Grocery. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/js/theme.js"></script>
+  <script src="/js/api.js"></script>`n  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>`n  <script src="/js/auth.js"></script>`n  <script src="/js/i18n.js"></script>
+  <script src="/js/cart.js"></script>
+  <script src="/js/main.js"></script>
+  <script>
+    // Home page init
+    document.addEventListener('DOMContentLoaded', async () => {
+      // categories
+      try {
+        const cats = await API.get('/api/categories');
+        const strip = document.getElementById('catStrip');
+        strip.innerHTML = cats.map(c => `
+          <div class="cat-card" onclick="location.href='/shop.html?cat=${c.id}'">
+            <div class="icon">${c.icon}</div>
+            <div class="name">${c.name}</div>
+          </div>
+        `).join('');
+      } catch (e) { console.error(e); }
+
+      // featured products (top rated)
+      try {
+        const products = await API.get('/api/products?sort=rating');
+        const grid = document.getElementById('featuredGrid');
+        grid.innerHTML = products.slice(0, 8).map(p => productCard(p)).join('');
+        bindAddButtons();
+      } catch (e) { console.error(e); }
+
+      // global search
+      const gs = document.getElementById('globalSearch');
+      gs.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && gs.value.trim()) {
+          location.href = '/shop.html?q=' + encodeURIComponent(gs.value.trim());
+        }
+      });
+    });
+  </script>
+</body>
+</html>

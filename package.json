@@ -1,0 +1,24 @@
+{
+  "name": "daily-fresh-grocery",
+  "version": "1.0.0",
+  "description": "Daily Fresh Grocery - e-commerce website (black UI, dark/light mode, no DB)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node seed.js"
+  },
+  "keywords": [
+    "grocery",
+    "ecommerce",
+    "fresh"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}

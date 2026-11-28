@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - Daily Fresh Grocery</title>
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="manifest" href="/manifest.json" />`n</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo"><span class="mark">D</span> Daily Fresh</a>
+      <nav class="nav">
+        <a href="/" data-i18n="home">Home</a>
+        <a href="/shop.html" data-i18n="shop">Shop</a>
+        <a href="/about.html" class="active" data-i18n="about">About</a>
+        <a href="/account.html" data-i18n="account">Account</a>
+      </nav>
+      <div class="header-actions"><span id="authSlot"></span>
+        <button class="theme-toggle" id="langToggle" aria-label="Toggle language" style="font-size:0.8rem;font-weight:700">EN</button>`n        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <a href="/wishlist.html" class="icon-btn" aria-label="Wishlist">?? <span class="cart-count" id="wishCount">0</span></a>`n        <a href="/cart.html" class="icon-btn" aria-label="Cart">🛒 <span class="cart-count" id="cartCount">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container" style="max-width:800px">
+        <h1>About Daily Fresh Grocery</h1>
+        <p>Daily Fresh Grocery is your neighborhood fresh produce store, now online. We believe everyone deserves access to farm-fresh vegetables, ripe fruits, dairy, bakery and pantry essentials — at fair prices, delivered to your door.</p>
+        <h3>Our Promise</h3>
+        <div class="features" style="margin:20px 0">
+          <div class="feature"><div class="icon">🌾</div><h4>Farm to Table</h4><p>Sourced directly from local farmers every morning.</p></div>
+          <div class="feature"><div class="icon">⚡</div><h4>Fast Delivery</h4><p>Same-day delivery within city limits.</p></div>
+          <div class="feature"><div class="icon">✅</div><h4>Quality Checked</h4><p>Every item inspected before dispatch.</p></div>
+        </div>
+        <h3>Contact</h3>
+        <p>Email: hello@dailyfresh.local<br/>Phone: +91 98765 43210<br/>Address: 12, Market Street, Chennai, India</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col"><a href="/" class="logo" style="margin-bottom:12px"><span class="mark">D</span> Daily Fresh</a><p style="color:var(--text-muted);font-size:0.9rem">Fresh groceries delivered daily.</p></div>
+        <div class="footer-col"><h4>Shop</h4><a href="/shop.html">All Products</a></div>
+        <div class="footer-col"><h4>Account</h4><a href="/account.html">My Account</a><a href="/cart.html">Cart</a></div>
+        <div class="footer-col"><h4>Company</h4><a href="/about.html">About Us</a></div>
+      </div>
+      <div class="footer-bottom">© 2026 Daily Fresh Grocery.</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/js/theme.js"></script>
+  <script src="/js/api.js"></script>`n  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>`n  <script src="/js/auth.js"></script>`n  <script src="/js/i18n.js"></script>
+  <script src="/js/cart.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
